@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="paper" cx="95%" cy="85%" r="86%">
+      <stop offset="0" stop-color="#efd7c0"/>
+      <stop offset="1" stop-color="#faefe1"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1200v630H0z"/>
+  <g fill="#362c27">
+    <text x="76" y="263" font-family="Baskerville, Georgia, serif" font-size="91" letter-spacing="-4">diya kejriwal<tspan fill="#34543e">.</tspan></text>
+    <text x="83" y="320" font-family="Arial, sans-serif" font-size="25" letter-spacing=".1">computer science at stanford.</text>
+    <text x="83" y="365" font-family="Arial, sans-serif" font-size="24" fill="#766659">reinforcement learning, evals, and simulations.</text>
+    <text x="83" y="455" font-family="Arial, sans-serif" font-size="23" fill="#34543e">diyak31.github.io</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 869 471 C 844 438 840 398 865 364 C 886 332 895 301 882 272 C 868 243 850 202 863 168"
+          stroke="#a1816d" stroke-width="1.7"/>
+    <path d="M 875 471 C 850 437 846 399 871 366 C 891 333 901 301 888 271 C 874 242 857 201 869 168"
+          stroke="#bc9982" stroke-width="1.2"/>
+    <path d="M 863 179 C 893 192 906 158 943 174 M 871 184 C 896 195 912 166 943 179"
+          stroke="#a1816d" stroke-width="1.5"/>
+    <path d="M 882 272 C 861 288 821 260 794 274 M 888 278 C 861 294 821 266 794 279"
+          stroke="#a1816d" stroke-width="1.5"/>
+    <path d="M 865 364 C 896 342 917 386 945 367 M 871 369 C 899 350 920 390 945 372"
+          stroke="#a1816d" stroke-width="1.5"/>
+    <path d="M 872 474 L 859 487 L 885 487 L 872 474 M 863 487 L 863 501 L 881 501 L 881 487 M 870 501 L 870 492 L 875 492 L 875 501"
+          stroke="#a1462e" stroke-width="1.55"/>
+    <g stroke="#34543e" stroke-width="1.25">
+      <path d="M 816 188 L 816 204 M 816 197 C 800 193 805 179 815 178 C 826 176 831 194 816 197"/>
+      <path d="M 797 201 L 797 213 M 797 207 C 785 204 789 194 797 193 C 805 192 809 204 797 207"/>
+      <path d="M 925 293 L 925 310 M 925 303 C 910 299 914 283 925 284 C 936 283 940 299 925 303"/>
+      <path d="M 943 308 L 943 319 M 943 313 C 932 312 935 301 943 302 C 950 300 953 311 943 313"/>
+      <path d="M 808 405 L 808 422 M 808 415 C 794 410 797 395 808 396 C 819 395 823 411 808 415"/>
+    </g>
+  </g>
+  <g fill="#34543e">
+    <circle cx="945" cy="176" r="4"/>
+    <circle cx="793" cy="276" r="4"/>
+    <circle cx="946" cy="369" r="4"/>
+  </g>
+  <g font-family="Baskerville, Georgia, serif" font-size="36" fill="#362c27" letter-spacing="-.6">
+    <text x="960" y="188">building</text>
+    <text x="781" y="288" text-anchor="end">writing</text>
+    <text x="961" y="381">thoughts</text>
+  </g>
+  <text x="892" y="498" fill="#766659" font-size="17" font-family="Arial, sans-serif">home</text>
+</svg>

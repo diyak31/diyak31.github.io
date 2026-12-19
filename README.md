@@ -10,16 +10,9 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
 
 Open `http://127.0.0.1:8765/`.
 
-## Deploy on Cloudflare Pages
+## Deployment
 
-Create a Git-integrated Pages project connected to this repository and use these settings:
-
-- Production branch: `main`
-- Framework preset: None
-- Build command: leave blank
-- Build output directory: `dist`
-
-Add the custom domain `diyakejriwal.com` in the project's Custom domains settings after registering the domain.
+The website is served by GitHub Pages at [diyak31.github.io](https://diyak31.github.io/). The GitHub Actions workflow publishes the contents of `dist/` whenever a commit lands on `main`.
 
 ## Update the website
 
@@ -31,4 +24,4 @@ git commit -m "Update website"
 git push origin main
 ```
 
-Cloudflare Pages will deploy the new version automatically once the Git integration is configured.
+GitHub Pages will deploy the new version automatically. Deployment progress is available in the repository's Actions tab.

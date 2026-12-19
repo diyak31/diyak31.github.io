@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>writing — diya kejriwal</title>
+  <link rel="stylesheet" href="style.css?v=forest-accents">
+</head>
+<body>
+  <main class="page writing-page">
+    <nav class="page-nav" aria-label="Main navigation">
+      <a href="index.html">diya kejriwal</a>
+      <div>
+        <a href="work.html">building</a>
+        <a href="writing.html" aria-current="page">writing</a>
+        <a href="thoughts.html">thoughts</a>
+      </div>
+    </nav>
+    <header class="page-header">
+      <h1>writing<span class="heading-dot">.</span></h1>
+    </header>
+    <section class="writing-section" aria-labelledby="technical-writes">
+      <h2 id="technical-writes">technical writes</h2>
+      <div class="writing-trail">
+      <svg class="writing-ink" aria-hidden="true" focusable="false">
+        <path class="ink-primary" fill="none" stroke="#a1816d" stroke-width="1" stroke-linecap="round"/>
+        <path class="ink-secondary" fill="none" stroke="#c3a48d" stroke-width=".65" stroke-linecap="round"/>
+      </svg>
+      <ul class="writing-list">
+        <li>
+          <span class="writing-stop" aria-hidden="true"></span>
+          <time datetime="2026-12-15">dec 15, 2026</time>
+          <a href="https://neosigma.ai/blog/auditing-cooperation-bench">auditing scale ai's cooperation bench</a>
+          <button class="writing-preview" aria-expanded="false" aria-controls="cooperation-preview" hidden><span aria-hidden="true">+</span> preview</button>
+          <p class="writing-summary" id="cooperation-preview" hidden>an audit of sandbox vulnerabilities and grading gaps in scale ai's simulated property-management benchmark.</p>
+        </li>
+        <li>
+          <span class="writing-stop" aria-hidden="true"></span>
+          <time datetime="2026-12-10">dec 10, 2026</time>
+          <a href="https://neosigma.ai/blog/auditing-coworkerbench">where mercor's coworkerbench rewards the wrong model behavior</a>
+          <button class="writing-preview" aria-expanded="false" aria-controls="coworker-preview" hidden><span aria-hidden="true">+</span> preview</button>
+          <p class="writing-summary" id="coworker-preview" hidden>looking for grader flaws and ways to game the reward across 100 simulated coworker tasks.</p>
+        </li>
+        <li>
+          <span class="writing-stop" aria-hidden="true"></span>
+          <time datetime="2026-11-11">nov 11, 2026</time>
+          <a href="https://neosigma.ai/blog/evaluate-your-plugin-before-your-users-do">evaluate your plugin before your users do</a>
+          <button class="writing-preview" aria-expanded="false" aria-controls="plugin-preview" hidden><span aria-hidden="true">+</span> preview</button>
+          <p class="writing-summary" id="plugin-preview" hidden>comparing how search plugins perform inside different agent harnesses using the same financial search tasks.</p>
+        </li>
+        <li>
+          <span class="writing-stop" aria-hidden="true"></span>
+          <time datetime="2026-11-06">nov 6, 2026</time>
+          <a href="https://neosigma.ai/blog/neoverifier-router">neosigma verifier router: find 4x as many agent failures at 93% lower cost</a>
+          <button class="writing-preview" aria-expanded="false" aria-controls="router-preview" hidden><span aria-hidden="true">+</span> preview</button>
+          <p class="writing-summary" id="router-preview" hidden>using confidence-based routing to check every production session and escalate uncertain verdicts to a stronger model.</p>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <p class="substack-coming">more coming soon on substack</p>
+  </main>
+  <script src="writing-trail.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>building — diya kejriwal</title>
+  <link rel="stylesheet" href="style.css?v=forest-accents">
+</head>
+<body>
+  <main class="page work-page">
+    <nav class="page-nav" aria-label="Main navigation">
+      <a href="index.html">diya kejriwal</a>
+      <div>
+        <a href="work.html" aria-current="page">building</a>
+        <a href="writing.html">writing</a>
+        <a href="thoughts.html">thoughts</a>
+      </div>
+    </nav>
+    <header class="page-header">
+      <h1>building<span class="heading-dot">.</span></h1>
+      <p>a little of what i've been up to.</p>
+    </header>
+    <div class="work-tour">
+      <nav class="work-map" aria-label="Explore selected work">
+        <svg class="work-map-sketch" viewBox="0 0 300 280" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path data-tour-road d="M 165 47.6 C 141 49 143 70 130 83 S 113 103 94 106.4 C 113 111 124 119 133 144 S 144 171 165 176.4 C 147 183 141 195 130 216 S 110 237 94 240.8" fill="none" stroke="#a98b74" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M 165 51 C 145 52 148 72 133 87 S 116 108 95 110 C 110 115 122 123 129 145 S 139 174 163 180 C 146 186 145 198 134 219 S 111 242 95 244" fill="none" stroke="#c3a48d" stroke-width=".8" stroke-linecap="round"/>
+          <path d="M 99 49 L 99 59 M 99 54 C 85 51 92 40 99 41 C 106 40 112 51 99 54 M 84 61 L 84 71 M 84 65 C 73 63 78 53 84 54 C 90 53 95 62 84 65" fill="none" stroke="#34543e" stroke-width="1" stroke-linecap="round"/>
+          <path d="M 177 123 L 177 133 M 177 127 C 166 125 169 115 177 116 C 185 115 189 125 177 127 M 192 132 L 192 139 M 192 135 C 182 133 187 124 192 125 C 197 124 202 133 192 135" fill="none" stroke="#34543e" stroke-width=".9" stroke-linecap="round"/>
+          <path d="M 185 229 L 193 221 L 201 229 M 188 227 L 188 236 L 198 236 L 198 227 M 192 236 L 192 231 L 195 231 L 195 236" fill="none" stroke="#a1816d" stroke-width=".95" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg class="work-map-mobile-sketch" viewBox="0 0 300 36" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path data-tour-road d="M 37.5 25.5 Q 76 20 112.5 25.5 Q 150 31 187.5 25.5 Q 225 20 262.5 25.5" fill="none" stroke="#a98b74" stroke-width=".9" stroke-linecap="round"/>
+          <path d="M 37.5 28 Q 76 23 112.5 28 Q 150 34 187.5 28 Q 225 23 262.5 28" fill="none" stroke="#c3a48d" stroke-width=".6" stroke-linecap="round"/>
+        </svg>
+        <a class="work-stop stop-neosigma" href="#neosigma" aria-controls="neosigma"><span class="stop-dot"></span><span>neosigma</span></a>
+        <a class="work-stop stop-you" href="#you" aria-controls="you"><span class="stop-dot"></span><span>you.com</span></a>
+        <a class="work-stop stop-sail" href="#sail" aria-controls="sail"><span class="stop-dot"></span><span>sail</span></a>
+        <a class="work-stop stop-projects" href="#personal-projects" aria-controls="personal-projects"><span class="stop-dot"></span><span>projects</span></a>
+      </nav>
+      <section class="entries tour-content" aria-label="Selected work">
+      <span class="visually-hidden tour-status" aria-live="polite"></span>
+      <article class="entry neosigma-work tour-panel" id="neosigma">
+        <p class="label">neosigma</p>
+        <h2>agent evaluation & simulation</h2>
+        <p>currently, i'm researching how to simulate mcp servers and the services they expose to generate realistic, reproducible environments for evaluating ai agents.</p>
+        <h3>previous work</h3>
+        <div class="work-history">
+          <p><strong>eval qa.</strong> used a swarm of agents to audit benchmark quality and uncover grader flaws, reward hacking, and environment leaks. this included audits of <a href="https://neosigma.ai/blog/auditing-cooperation-bench">scale ai's cooperation bench</a> and <a href="https://neosigma.ai/blog/auditing-coworkerbench">mercor's coworkerbench</a>.</p>
+          <p><strong>api evaluations.</strong> built infrastructure for evaluating how agents use apis, mcp tools, and plugins across different models and agent harnesses. <a href="https://neosigma.ai/blog/evaluate-your-plugin-before-your-users-do">read about plugin evaluations</a>.</p>
+          <p><strong>verifier routing.</strong> helped design a <a href="https://neosigma.ai/blog/neoverifier-router">hybrid verification system</a> that uses per-verifier confidence thresholds to route uncertain judgments from a lightweight decision model to a stronger llm. on one customer's production data, it caught 3.8x as many failures at 93% lower cost compared to sonnet 5 at a projected 30% sample rate.</p>
+        </div>
+      </article>
+      <article class="entry tour-panel" id="you">
+        <p class="label">you.com</p>
+        <h2>people search</h2>
+        <p>i built an end-to-end endpoint that translates natural language queries about people into structured search results. i designed the index schema to index 1b+ people records using opensearch and designed the retrieval pipeline including fine tuning qwen to retrieve results, and nemotron to rerank. <a class="work-link" href="https://you.com/resources/introducing-knowledge-pro">read about</a> you.com people search</p>
+      </article>
+      <article class="entry tour-panel" id="sail">
+        <p class="label">stanford ai laboratory (SAIL)</p>
+        <h2>3d reconstruction of curly and afro-textured hair</h2>
+        <p>i worked on computer vision and graphics techniques for reconstructing curly and afro-textured hair in 3d, focusing on improving geometric consistency, texture reconstruction, and visual fidelity. i also built data pipelines for processing high-resolution images and 3d data.</p>
+      </article>
+      <section class="personal-projects tour-panel" id="personal-projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">personal projects.</h2>
+      <article class="entry">
+        <h3><a class="work-link" href="https://github.com/diyak31/Seg-DiT">pixel-dit</a></h3>
+        <p>developed a two-stage brain tumor segmentation pipeline combining an nnU-Net-lite backbone with a diffusion-based refinement model to preserve fine tumor boundaries.</p>
+      </article>
+      <article class="entry">
+        <h3><a class="work-link" href="https://github.com/diyak31/224rfinalproject">dense language rewards for reasoning</a></h3>
+        <p>explored step-level natural-language feedback as a reward signal for grpo fine-tuning and investigated reward hacking when critic scores diverged from held-out accuracy.</p>
+      </article>
+      </section>
+      <p class="tour-next" hidden><a href="#you">next: you.com</a></p>
+      </section>
+    </div>
+  </main>
+  <script src="walker-art.js"></script>
+  <script src="work-tour.js?v=ink-walker"></script>
+</body>
+</html>

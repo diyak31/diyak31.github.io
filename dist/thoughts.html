@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>thoughts — diya kejriwal</title>
+  <link rel="stylesheet" href="style.css?v=forest-accents">
+</head>
+<body>
+  <main class="page thoughts-page">
+    <nav class="page-nav" aria-label="Main navigation">
+      <a href="index.html">diya kejriwal</a>
+      <div>
+        <a href="work.html">building</a>
+        <a href="writing.html">writing</a>
+        <a href="thoughts.html" aria-current="page">thoughts</a>
+      </div>
+    </nav>
+    <header class="page-header">
+      <h1>thoughts<span class="heading-dot">.</span></h1>
+      <p>things i'm reading, and what stuck with me.</p>
+    </header>
+    <div class="reading-journals">
+      <nav class="reading-categories" aria-label="Reading categories">
+        <a href="#technical-reads">technical reads</a>
+        <a href="#life-reads">life reads</a>
+      </nav>
+      <div class="reading-spread">
+      <nav class="reading-index" aria-label="Choose a reading" hidden></nav>
+      <div class="reading-pages">
+      <p class="reading-status visually-hidden" aria-live="polite"></p>
+      <section class="reading-stream" id="technical-reads" aria-labelledby="technical-heading">
+        <h2 id="technical-heading">technical reads</h2>
+        <article class="reading-note" id="ai-10x">
+          <p class="reading-meta">elad gil · dec 17, 2026</p>
+          <h3><a href="https://x.com/eladgil/status/2133665154470683001">ai 10x acceleration in 2027</a></h3>
+          <p class="reading-takeaway">i keep coming back to the fact that ai capabilities are growing exponentially while adoption is growing much more linearly. it's interesting to predict and analyze how ai capabilities trickle down to the end user.</p>
+        </article>
+        <article class="reading-note" id="agent-world">
+          <p class="reading-meta">guanting dong et al. · apr 20, 2026</p>
+          <h3><a href="https://arxiv.org/abs/2604.18292">agent-world: scaling real-world environment synthesis</a></h3>
+          <p class="reading-takeaway">what stood out to me is how they start with real mcp server specs and tool docs, mine relevant web data into databases, and generate executable tools with unit tests. this ties pretty closely to what i'm exploring at neosigma around building realistic eval environments from real tools and data.</p>
+        </article>
+      </section>
+      <section class="reading-stream" id="life-reads" aria-labelledby="life-heading">
+        <h2 id="life-heading">life reads</h2>
+        <article class="reading-note" id="let-things-be">
+          <p class="reading-meta">teodoraa · jul 6, 2026</p>
+          <h3><a href="https://teoocriss.substack.com/p/for-your-own-sanity-let-things-be">for your own sanity, let things be</a></h3>
+          <p class="reading-takeaway">i like the idea that you can move on from something without having all the answers. in sf, progress is so rapid, and sometimes as a student extremely overwhelming. this is a reminder to evaluate the opportunity cost of exploring one thing as time is our most valuable asset.</p>
+        </article>
+        <article class="reading-note" id="hunger-to-be-everything">
+          <p class="reading-meta">amber · may 15, 2025</p>
+          <h3><a href="https://odetoapoet.substack.com/p/the-hunger-to-be-everything">the hunger to be everything.</a></h3>
+          <p class="reading-takeaway">this made me think about how much of what we want is shaped by watching other people's lives. in a world of so much generated content and ideas, its most important to preserve sense of self.</p>
+        </article>
+      </section>
+      </div>
+      </div>
+    </div>
+  </main>
+  <script src="reading-notebook.js?v=notepad"></script>
+</body>
+</html>

@@ -35,8 +35,8 @@ function prepareMap(selector, points) {
 }
 
 const maps = [
-  prepareMap('.work-map-sketch', [[165, 47.6], [94, 106.4], [165, 176.4], [94, 240.8]]),
-  prepareMap('.work-map-mobile-sketch', [[37.5, 25.5], [112.5, 25.5], [187.5, 25.5], [262.5, 25.5]])
+  prepareMap('.work-map-sketch', [[165, 47.6], [94, 106.4], [165, 176.4], [94, 240.8], [165, 306.4]]),
+  prepareMap('.work-map-mobile-sketch', [[30, 25.5], [90, 25.5], [150, 25.5], [210, 25.5], [270, 25.5]])
 ];
 
 function moveTraveler(index, animate) {
